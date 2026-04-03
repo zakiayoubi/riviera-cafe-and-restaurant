@@ -1,0 +1,296 @@
+/* ============================================================
+   contact.css — Styles specific to contact.html
+   ============================================================ */
+
+/* ── Page hero ─────────────────────────────────────────────── */
+.page-hero {
+  position: relative;
+  height: 48vh;
+  min-height: 340px;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: var(--space-16);
+  overflow: hidden;
+}
+
+.page-hero__bg {
+  position: absolute;
+  inset: -10% 0 0 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.page-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(26, 39, 68, 0.35) 0%,
+    rgba(26, 39, 68, 0.78) 100%
+  );
+}
+
+.page-hero__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.page-hero__eyebrow {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--color-terracotta);
+  margin-bottom: var(--space-4);
+}
+
+.page-hero__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-3xl);
+  font-weight: 300;
+  color: var(--color-white);
+  line-height: 1.1;
+}
+
+.page-hero__title em {
+  font-style: italic;
+  color: var(--color-terracotta);
+}
+
+.page-hero__subtitle {
+  margin-top: var(--space-4);
+  font-size: var(--text-base);
+  color: rgba(255, 255, 255, 0.72);
+  max-width: 480px;
+}
+
+/* ── Contact main section ──────────────────────────────────── */
+.contact-main {
+  padding-block: var(--space-20);
+}
+
+.contact-main .container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-16);
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .contact-main .container {
+    grid-template-columns: 5fr 7fr;
+    gap: var(--space-20);
+  }
+}
+
+/* ── Info panel ────────────────────────────────────────────── */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.contact-info__heading {
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  font-weight: 300;
+  color: var(--color-navy);
+  margin-bottom: var(--space-2);
+  line-height: 1.15;
+}
+
+.contact-info__heading em {
+  font-style: italic;
+  color: var(--color-terracotta);
+}
+
+.contact-info__lead {
+  font-size: var(--text-base);
+  color: var(--color-text-mid);
+  line-height: 1.7;
+}
+
+.contact-info__block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--color-navy-dim);
+}
+
+.contact-info__block:last-child {
+  border-bottom: none;
+}
+
+.contact-info__label {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-terracotta);
+}
+
+.contact-info__value {
+  font-size: var(--text-base);
+  color: var(--color-text-dark);
+  line-height: 1.6;
+}
+
+a.contact-info__value {
+  transition: color var(--transition-fast);
+}
+
+a.contact-info__value:hover {
+  color: var(--color-terracotta);
+}
+
+.contact-info__phone {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  color: var(--color-navy);
+  transition: color var(--transition-fast);
+}
+
+.contact-info__phone:hover {
+  color: var(--color-terracotta);
+}
+
+/* Hours table within contact info */
+.contact-info .hours-table td {
+  font-size: var(--text-sm);
+  padding-block: 0.35rem;
+}
+
+/* ── Reserve panel ─────────────────────────────────────────── */
+.reserve-panel {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-12);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  align-self: start;
+}
+
+.reserve-panel h2 {
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  font-weight: 300;
+  color: var(--color-navy);
+  line-height: 1.15;
+}
+
+.reserve-panel h2 em {
+  font-style: italic;
+  color: var(--color-terracotta);
+}
+
+.reserve-panel__lead {
+  font-size: var(--text-base);
+  color: var(--color-text-mid);
+  line-height: 1.7;
+}
+
+.reserve-panel__phone {
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-terracotta);
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  text-align: center;
+  transition: background-color var(--transition-base),
+              transform var(--transition-base),
+              box-shadow var(--transition-base);
+}
+
+.reserve-panel__phone:hover {
+  background-color: var(--color-terracotta-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(200, 148, 90, 0.35);
+}
+
+.reserve-panel__phone:active {
+  transform: translateY(0);
+}
+
+.reserve-panel__note {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-text-light);
+}
+
+/* ── Map embed ─────────────────────────────────────────────── */
+.map-section {
+  background-color: var(--color-navy);
+}
+
+.map-embed {
+  width: 100%;
+  height: 460px;
+  overflow: hidden;
+  display: block;
+  filter: grayscale(20%) contrast(1.05);
+}
+
+.map-embed iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* ── Quick info strip ──────────────────────────────────────── */
+.quick-info {
+  background-color: var(--color-navy-light);
+  padding-block: var(--space-12);
+}
+
+.quick-info .container {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  text-align: center;
+}
+
+.quick-info__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-inline: var(--space-8);
+  border-right: 1px solid rgba(249, 244, 236, 0.15);
+}
+
+.quick-info__item:last-child {
+  border-right: none;
+}
+
+.quick-info__label {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: rgba(249, 244, 236, 0.45);
+  font-weight: 700;
+}
+
+.quick-info__value {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  color: var(--color-cream);
+}
+
+a.quick-info__value:hover {
+  color: var(--color-terracotta);
+}

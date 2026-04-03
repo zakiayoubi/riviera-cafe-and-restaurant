@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Riviera Cafe & Restaurant — Cozy waterfront dining on False Creek at Stamps Landing, Vancouver. Brunch, live music, dog-friendly patio, and harbour views.">
+  <meta property="og:title" content="Riviera Cafe & Restaurant | False Creek, Vancouver">
+  <meta property="og:description" content="Cozy waterfront dining on False Creek. Brunch, live music, dog-friendly patio.">
+  <meta property="og:type" content="website">
+  <title>Riviera Cafe & Restaurant | False Creek, Vancouver</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- ══ Navigation ══════════════════════════════════════════════ -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav__logo">
+        Riviera <span>Cafe & Restaurant</span>
+      </a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"   class="nav__link">Home</a></li>
+        <li><a href="menu.html"    class="nav__link">Menu</a></li>
+        <li><a href="about.html"   class="nav__link">About</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+
+      <a href="contact.html" class="btn-nav" aria-label="Contact us">Reserve a Table</a>
+
+      <button class="nav__hamburger" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav__mobile" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html"   class="nav__mobile-link">Home</a>
+    <a href="menu.html"    class="nav__mobile-link">Menu</a>
+    <a href="about.html"   class="nav__mobile-link">About</a>
+    <a href="contact.html" class="nav__mobile-link">Contact</a>
+    <a href="tel:+16047079454" class="btn-primary">Reserve a Table</a>
+  </div>
+
+  <!-- ══ Hero ════════════════════════════════════════════════════ -->
+  <section class="hero" role="banner">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <span class="hero__eyebrow">False Creek · Stamps Landing · Vancouver</span>
+      <h1 class="hero__title">
+        A Cozy Waterfront<br><em>Dining Experience</em>
+      </h1>
+      <p class="hero__subtitle">
+        Fresh brunch, live music, and harbour views<br>
+        where the Pacific Northwest meets the Mediterranean
+      </p>
+      <div class="hero__actions">
+        <a href="menu.html" class="btn-primary">View Our Menu</a>
+        <a href="https://maps.google.com/?q=617+Stamps+Landing+Vancouver+BC" class="btn-secondary" target="_blank" rel="noopener noreferrer">Get Directions</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══ Features Strip ══════════════════════════════════════════ -->
+  <section class="features section--dark">
+    <div class="container">
+      <div class="features__grid" data-stagger>
+
+        <div class="feature-item reveal">
+          <div class="feature-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M26 8C26 8 10 18 10 30a16 16 0 0 0 32 0C42 18 26 8 26 8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M26 36v-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M10 34h32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".4"/>
+            </svg>
+          </div>
+          <h3>Waterfront Views</h3>
+          <p>Dining on the edge of False Creek with patio seating along the seawall</p>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="26" cy="26" r="16" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 22v8M26 19v11M32 22v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M16 34h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".4"/>
+            </svg>
+          </div>
+          <h3>Live Music</h3>
+          <p>Weekly live performances set the mood for an unforgettable evening</p>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M38 28c0 7-5.4 12-12 12S14 35 14 28c0-8 8-18 12-22 4 4 12 14 12 22z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="35" cy="16" r="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M32 16h6M35 13v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Dog-Friendly Patio</h3>
+          <p>Bring your four-legged friends along for brunch on the sunny patio</p>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 20h24v16a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V20z" stroke="currentColor" stroke-width="2"/>
+              <path d="M38 24h2a4 4 0 0 1 0 8h-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14 12h24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M20 12V10M26 12V10M32 12V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Award-Winning Brunch</h3>
+          <p>Beloved by locals with a 4.7&#9733; rating and over 155 glowing reviews</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ About Preview ═══════════════════════════════════════════ -->
+  <section class="about-preview section">
+    <div class="container">
+      <div class="about-preview__text reveal">
+        <span class="eyebrow">Our Story</span>
+        <h2>Where Every Guest<br><em>Feels Like Family</em></h2>
+        <p>
+          Nestled along the waterfront at Stamps Landing, Riviera brings the warmth of Mediterranean
+          hospitality to the shores of False Creek. Owner Bela has created a space where the food is
+          honest, the coffee is exceptional, and every person who walks through the door is welcomed
+          like an old friend.
+        </p>
+        <p>
+          Whether you're here for a lazy Sunday brunch, a sunset dinner with wine, or simply a
+          great cup of coffee while watching the boats go by — there's always a place for you at Riviera.
+        </p>
+        <a href="about.html" class="btn-primary">Meet Our Story</a>
+      </div>
+
+      <div class="about-preview__image-wrap reveal">
+        <img
+          src="assets/images/restaurant-interior.jpg"
+          alt="Warm, inviting interior of Riviera Cafe & Restaurant"
+          loading="lazy"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ Featured Dishes ═════════════════════════════════════════ -->
+  <section class="dishes section">
+    <div class="container">
+      <div class="dishes__header reveal">
+        <span class="eyebrow">From the Kitchen</span>
+        <h2>A Taste of <em>Riviera</em></h2>
+      </div>
+
+      <div class="dishes__grid" data-stagger>
+
+        <article class="dish-card reveal">
+          <div class="dish-card__image">
+            <img
+              src="assets/images/eggs-benedict.jpg"
+              alt="Riviera Eggs Benedict with smoked BC salmon"
+              loading="lazy"
+            >
+          </div>
+          <div class="dish-card__body">
+            <span class="dish-card__category">Brunch</span>
+            <h3 class="dish-card__name">Riviera Eggs Benedict</h3>
+            <p class="dish-card__desc">
+              Smoked BC salmon, perfectly poached eggs, and our signature dill hollandaise
+              served on toasted sourdough.
+            </p>
+          </div>
+        </article>
+
+        <article class="dish-card reveal">
+          <div class="dish-card__image">
+            <img
+              src="assets/images/salmon-plate.jpg"
+              alt="Fresh Mediterranean plate with seasonal vegetables"
+              loading="lazy"
+            >
+          </div>
+          <div class="dish-card__body">
+            <span class="dish-card__category">Mains</span>
+            <h3 class="dish-card__name">False Creek Salmon</h3>
+            <p class="dish-card__desc">
+              Pan-seared BC salmon with caperberry butter, haricots verts, and new potatoes.
+              Simply, perfectly fresh.
+            </p>
+          </div>
+        </article>
+
+        <article class="dish-card reveal">
+          <div class="dish-card__image">
+            <img
+              src="assets/images/cortado.jpg"
+              alt="Beautifully crafted latte with latte art"
+              loading="lazy"
+            >
+          </div>
+          <div class="dish-card__body">
+            <span class="dish-card__category">Coffee</span>
+            <h3 class="dish-card__name">The Perfect Cortado</h3>
+            <p class="dish-card__desc">
+              Double espresso balanced with equal parts silky steamed milk.
+              Made with locally roasted, single-origin beans.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="dishes__cta text-center reveal" style="margin-top: var(--space-12);">
+        <a href="menu.html" class="btn-primary">Explore the Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ Reviews ═════════════════════════════════════════════════ -->
+  <section class="reviews section--dark section">
+    <div class="container">
+      <div class="reviews__header reveal">
+        <div class="reviews__badge">
+          <span class="reviews__stars" aria-label="5 stars">★★★★★</span>
+          <span class="reviews__score" data-count="4.7" data-decimals="1">4.7</span>
+          <span class="reviews__count">155 Google Reviews</span>
+        </div>
+        <h2>What Our Guests <em>Say</em></h2>
+      </div>
+
+      <div class="reviews__grid" data-stagger>
+
+        <blockquote class="review-card reveal">
+          <p>
+            "Bela is the most wonderful host — she remembered us from our first visit and made
+            us feel like regulars immediately. The warmth here is unlike anywhere else in the city."
+          </p>
+          <footer><cite>— Sarah M., Google Reviews</cite></footer>
+        </blockquote>
+
+        <blockquote class="review-card reveal">
+          <p>
+            "The patio right on the water is absolutely stunning, especially at sunset.
+            We brought our dog and they were so welcoming. We'll be back every weekend."
+          </p>
+          <footer><cite>— James T., Google Reviews</cite></footer>
+        </blockquote>
+
+        <blockquote class="review-card reveal">
+          <p>
+            "The quality of the food and coffee is genuinely exceptional. I ordered the pasta —
+            the portion was huge and the taste divine. Riviera is a hidden gem on the seawall."
+          </p>
+          <footer><cite>— Maria K., Google Reviews</cite></footer>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ Hours & Location ════════════════════════════════════════ -->
+  <section class="location-strip">
+    <div class="container">
+
+      <div class="location-strip__hours reveal">
+        <p class="location-strip__heading">Opening Hours</p>
+        <table class="hours-table" aria-label="Opening hours">
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>10:00 am – 5:00 pm</td>
+            </tr>
+            <tr>
+              <td>Tuesday – Thursday</td>
+              <td>10:00 am – 9:00 pm</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td class="hours-closed">Closed</td>
+            </tr>
+            <tr>
+              <td>Saturday – Sunday</td>
+              <td>10:00 am – 9:00 pm</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="location-strip__visit reveal">
+        <p class="location-strip__heading">Find Us</p>
+        <address class="location-strip__address">
+          617 Stamps Landing<br>Vancouver, BC V5Z 3Z1
+        </address>
+        <a href="tel:+16047079454" class="location-strip__phone">(604) 707-9454</a>
+        <a href="contact.html" class="btn-primary">Get in Touch</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ Footer ══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="index.html" class="footer__brand-logo">
+            Riviera <span>Cafe & Restaurant</span>
+          </a>
+          <p class="footer__tagline">
+            A cozy waterfront dining experience on False Creek — where every guest
+            feels like family.
+          </p>
+        </div>
+
+        <!-- Hours -->
+        <div>
+          <p class="footer__heading">Hours</p>
+          <div class="footer__hours-row"><span class="footer__hours-day">Monday</span><span class="footer__hours-time">10am – 5pm</span></div>
+          <div class="footer__hours-row"><span class="footer__hours-day">Tue – Thu</span><span class="footer__hours-time">10am – 9pm</span></div>
+          <div class="footer__hours-row"><span class="footer__hours-day">Friday</span><span class="footer__hours-closed">Closed</span></div>
+          <div class="footer__hours-row"><span class="footer__hours-day">Sat – Sun</span><span class="footer__hours-time">10am – 9pm</span></div>
+        </div>
+
+        <!-- Navigation -->
+        <div>
+          <p class="footer__heading">Navigate</p>
+          <nav class="footer__nav" aria-label="Footer navigation">
+            <a href="index.html"   class="footer__nav-link">Home</a>
+            <a href="menu.html"    class="footer__nav-link">Menu</a>
+            <a href="about.html"   class="footer__nav-link">About</a>
+            <a href="contact.html" class="footer__nav-link">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <p class="footer__heading">Contact</p>
+          <div class="footer__contact-item">
+            <span class="footer__contact-label">Address</span>
+            <address class="footer__contact-value">617 Stamps Landing<br>Vancouver, BC V5Z 3Z1</address>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-label">Phone</span>
+            <a href="tel:+16047079454" class="footer__contact-value">(604) 707-9454</a>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-label">Location</span>
+            <a href="https://maps.google.com/?q=617+Stamps+Landing+Vancouver+BC" class="footer__contact-value" target="_blank" rel="noopener noreferrer">View on Google Maps</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">
+          &copy; <span class="js-year"></span> Riviera Cafe & Restaurant. All rights reserved.
+        </p>
+        <div class="footer__bottom-links">
+          <a href="contact.html" class="footer__bottom-link">Reservations</a>
+          <a href="menu.html"    class="footer__bottom-link">Menu</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

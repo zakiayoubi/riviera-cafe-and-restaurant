@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Riviera Cafe & Restaurant menu — Breakfast, brunch, mains, coffee, drinks and desserts. Waterfront dining at Stamps Landing, Vancouver.">
+  <title>Menu | Riviera Cafe & Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+  <!-- ══ Navigation ══════════════════════════════════════════════ -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav__logo">
+        Riviera <span>Cafe & Restaurant</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"   class="nav__link">Home</a></li>
+        <li><a href="menu.html"    class="nav__link">Menu</a></li>
+        <li><a href="about.html"   class="nav__link">About</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      <a href="tel:+16047079454" class="btn-nav">Reserve a Table</a>
+      <button class="nav__hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav__mobile" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html"   class="nav__mobile-link">Home</a>
+    <a href="menu.html"    class="nav__mobile-link">Menu</a>
+    <a href="about.html"   class="nav__mobile-link">About</a>
+    <a href="contact.html" class="nav__mobile-link">Contact</a>
+    <a href="tel:+16047079454" class="btn-primary">Reserve a Table</a>
+  </div>
+
+  <!-- ══ Page Hero ═══════════════════════════════════════════════ -->
+  <section class="page-hero" role="banner">
+    <div class="page-hero__bg" style="background-image: url('assets/images/menu-hero.jpg');" aria-hidden="true"></div>
+    <div class="page-hero__overlay" aria-hidden="true"></div>
+    <div class="page-hero__content container">
+      <span class="page-hero__eyebrow">Riviera Cafe & Restaurant</span>
+      <h1 class="page-hero__title">Our <em>Menu</em></h1>
+      <p class="page-hero__subtitle">
+        Fresh, seasonal, and made with love — from morning brunch to evening dining.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ Sticky Category Nav ═════════════════════════════════════ -->
+  <nav class="menu-nav" aria-label="Menu categories">
+    <div class="container">
+      <ul class="menu-nav__list" role="list">
+        <li><a href="#brunch"   class="menu-nav__link active">Breakfast &amp; Brunch</a></li>
+        <li><a href="#mains"    class="menu-nav__link">Mains</a></li>
+        <li><a href="#drinks"   class="menu-nav__link">Coffee &amp; Drinks</a></li>
+        <li><a href="#desserts" class="menu-nav__link">Desserts</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ══ Menu Intro ══════════════════════════════════════════════ -->
+  <div class="menu-intro container reveal">
+    <span class="eyebrow">Stamps Landing · Vancouver</span>
+    <h2>Good Food, <em>Honestly Made</em></h2>
+    <p>
+      Our menu celebrates the Pacific Northwest — fresh local ingredients, Mediterranean
+      influences, and the kind of cooking that makes you linger a little longer.
+      Breakfast and brunch served daily until 3pm.
+    </p>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       SECTION 1: BREAKFAST & BRUNCH
+       ══════════════════════════════════════════════════════════════ -->
+  <section id="brunch" class="menu-section">
+    <div class="container">
+
+      <div class="menu-section__header reveal">
+        <span class="eyebrow">Morning Favourites</span>
+        <h2 class="menu-section__title">Breakfast &amp; Brunch</h2>
+        <p class="menu-section__subtitle">Served daily · Monday 10am–5pm &middot; Tue–Sun until 3pm</p>
+      </div>
+
+      <div class="menu-items" data-stagger>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Riviera Eggs Benedict</h3>
+            <p class="menu-item__desc">Smoked BC salmon, perfectly poached eggs, dill hollandaise, sourdough</p>
+          </div>
+          <span class="menu-item__price">$18</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">French Toast Royale</h3>
+            <p class="menu-item__desc">Thick-cut brioche, fresh seasonal berries, mascarpone, local honey, candied pecans</p>
+          </div>
+          <span class="menu-item__price">$16</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Avocado Toast</h3>
+            <p class="menu-item__desc">Whipped lemon ricotta, heirloom tomato, microgreens, dukkah, two eggs your way</p>
+          </div>
+          <span class="menu-item__price">$15</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Granola Bowl</h3>
+            <p class="menu-item__desc">House-toasted granola, Greek yogurt, seasonal fruit compote, wildflower honey</p>
+          </div>
+          <span class="menu-item__price">$13</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">The Riviera Omelette</h3>
+            <p class="menu-item__desc">Three eggs, creamy brie, sun-dried tomato, fresh basil, mixed house greens</p>
+          </div>
+          <span class="menu-item__price">$17</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Full English Breakfast</h3>
+            <p class="menu-item__desc">Two eggs, back bacon, pork sausage, grilled tomato, mushrooms, baked beans, toast</p>
+          </div>
+          <span class="menu-item__price">$19</span>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       SECTION 2: MAINS
+       ══════════════════════════════════════════════════════════════ -->
+  <section id="mains" class="menu-section menu-section--alt">
+    <div class="container">
+
+      <div class="menu-section__header reveal">
+        <span class="eyebrow">Lunch &amp; Dinner</span>
+        <h2 class="menu-section__title">Mains</h2>
+        <p class="menu-section__subtitle">Served Tuesday–Sunday from 11:00 am</p>
+      </div>
+
+      <div class="menu-items" data-stagger>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Seafood Linguine</h3>
+            <p class="menu-item__desc">Pacific clams, wild BC prawns, white wine, cherry tomatoes, chilli, fresh herbs, sourdough</p>
+          </div>
+          <span class="menu-item__price">$26</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">False Creek Salmon</h3>
+            <p class="menu-item__desc">Pan-seared BC salmon, caperberry lemon butter, haricots verts, herb new potatoes</p>
+          </div>
+          <span class="menu-item__price">$28</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Mediterranean Chicken</h3>
+            <p class="menu-item__desc">Herb-roasted free-range chicken, olives, capers, roasted peppers, lemon, seasonal vegetables</p>
+          </div>
+          <span class="menu-item__price">$24</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Halloumi &amp; Roasted Vegetable Stack <span class="menu-item__badge">Vegetarian</span></h3>
+            <p class="menu-item__desc">Grilled halloumi, roasted peppers, zucchini, spinach pesto, pearl grain salad</p>
+          </div>
+          <span class="menu-item__price">$22</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Charcuterie &amp; Cheese Board</h3>
+            <p class="menu-item__desc">Chef's rotating selection, house-made preserves, honeycomb, artisan crackers, seasonal fruit</p>
+          </div>
+          <span class="menu-item__price">$24</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Riviera Caesar Salad</h3>
+            <p class="menu-item__desc">Romaine hearts, house dressing, parmesan, anchovy, herbed croutons — add grilled chicken +$6</p>
+          </div>
+          <span class="menu-item__price">$17</span>
+        </article>
+
+      </div>
+
+      <div class="menu-note reveal">
+        <p><strong>Note:</strong> Menu items change seasonally to reflect the best local and imported ingredients. Please ask your server about today's specials and any dietary requirements.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       SECTION 3: COFFEE & DRINKS
+       ══════════════════════════════════════════════════════════════ -->
+  <section id="drinks" class="menu-section">
+    <div class="container">
+
+      <div class="menu-section__header reveal">
+        <span class="eyebrow">Raise a Glass</span>
+        <h2 class="menu-section__title">Coffee &amp; Drinks</h2>
+        <p class="menu-section__subtitle">Coffee made with locally roasted, single-origin beans</p>
+      </div>
+
+      <!-- Coffee -->
+      <div style="max-width: var(--container-narrow); margin-inline: auto; margin-bottom: var(--space-8);">
+        <p class="ornament reveal">
+          <span>Coffee &amp; Non-Alcoholic</span>
+        </p>
+      </div>
+
+      <div class="menu-items--grid" data-stagger>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">House Drip Coffee</h3>
+            <p class="menu-item__desc">Single-origin, locally roasted, free refills</p>
+          </div>
+          <span class="menu-item__price">$4</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Cortado</h3>
+            <p class="menu-item__desc">Double espresso, equal parts steamed oat milk</p>
+          </div>
+          <span class="menu-item__price">$5</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Flat White</h3>
+            <p class="menu-item__desc">Ristretto espresso, micro-foamed whole milk</p>
+          </div>
+          <span class="menu-item__price">$5</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Matcha Latte</h3>
+            <p class="menu-item__desc">Ceremonial grade matcha, oat milk, touch of honey</p>
+          </div>
+          <span class="menu-item__price">$6</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Chai Latte</h3>
+            <p class="menu-item__desc">House spiced chai concentrate, steamed milk</p>
+          </div>
+          <span class="menu-item__price">$5</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Freshly Squeezed Juice</h3>
+            <p class="menu-item__desc">Orange, grapefruit, or seasonal blend</p>
+          </div>
+          <span class="menu-item__price">$6</span>
+        </article>
+
+      </div>
+
+      <!-- Alcohol -->
+      <div style="max-width: var(--container-narrow); margin-inline: auto; margin-top: var(--space-12); margin-bottom: var(--space-8);">
+        <p class="ornament reveal">
+          <span>Cocktails, Wine &amp; Beer</span>
+        </p>
+      </div>
+
+      <div class="menu-items--grid" data-stagger>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Riviera Spritz</h3>
+            <p class="menu-item__desc">House prosecco, aperol, fresh orange, soda — house signature</p>
+          </div>
+          <span class="menu-item__price">$12</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">False Creek Mule</h3>
+            <p class="menu-item__desc">House vodka, ginger beer, fresh lime, mint</p>
+          </div>
+          <span class="menu-item__price">$13</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Okanagan White Wine</h3>
+            <p class="menu-item__desc">Rotating BC selection — ask your server</p>
+          </div>
+          <span class="menu-item__price">$10–$14</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Okanagan Red Wine</h3>
+            <p class="menu-item__desc">Rotating BC selection — ask your server</p>
+          </div>
+          <span class="menu-item__price">$10–$14</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Local Craft Beer</h3>
+            <p class="menu-item__desc">Vancouver's finest rotating taps and bottles</p>
+          </div>
+          <span class="menu-item__price">$8</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Mimosa</h3>
+            <p class="menu-item__desc">Prosecco, fresh-squeezed orange juice — bottomless brunch option</p>
+          </div>
+          <span class="menu-item__price">$9</span>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       SECTION 4: DESSERTS
+       ══════════════════════════════════════════════════════════════ -->
+  <section id="desserts" class="menu-section menu-section--alt">
+    <div class="container">
+
+      <div class="menu-section__header reveal">
+        <span class="eyebrow">Something Sweet</span>
+        <h2 class="menu-section__title">Desserts</h2>
+        <p class="menu-section__subtitle">Made fresh daily — ask about today's seasonal creation</p>
+      </div>
+
+      <div class="menu-items" data-stagger>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Lemon Panna Cotta</h3>
+            <p class="menu-item__desc">Meyer lemon, vanilla bean, fresh wild berry coulis, candied zest</p>
+          </div>
+          <span class="menu-item__price">$10</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">House Tiramisu</h3>
+            <p class="menu-item__desc">Bela's own recipe — espresso-soaked ladyfingers, mascarpone, dark chocolate</p>
+          </div>
+          <span class="menu-item__price">$11</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Seasonal Tart</h3>
+            <p class="menu-item__desc">Ask your server — our pastry chef creates something new every day</p>
+          </div>
+          <span class="menu-item__price">$9</span>
+        </article>
+
+        <article class="menu-item reveal">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Affogato</h3>
+            <p class="menu-item__desc">Double espresso poured over house-made vanilla gelato</p>
+          </div>
+          <span class="menu-item__price">$8</span>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ Footer ══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__brand-logo">Riviera <span>Cafe & Restaurant</span></a>
+          <p class="footer__tagline">A cozy waterfront dining experience on False Creek — where every guest feels like family.</p>
+        </div>
+        <div>
+          <p class="footer__heading">Hours</p>
+          <div class="footer__hours-row"><span class="footer__hours-day">Monday</span><span class="footer__hours-time">10am – 5pm</span></div>
+          <div class="footer__hours-row"><span class="footer__hours-day">Tue – Thu</span><span class="footer__hours-time">10am – 9pm</span></div>
+          <div class="footer__hours-row"><span class="footer__hours-day">Friday</span><span class="footer__hours-closed">Closed</span></div>
+          <div class="footer__hours-row"><span class="footer__hours-day">Sat – Sun</span><span class="footer__hours-time">10am – 9pm</span></div>
+        </div>
+        <div>
+          <p class="footer__heading">Navigate</p>
+          <nav class="footer__nav" aria-label="Footer navigation">
+            <a href="index.html"   class="footer__nav-link">Home</a>
+            <a href="menu.html"    class="footer__nav-link">Menu</a>
+            <a href="about.html"   class="footer__nav-link">About</a>
+            <a href="contact.html" class="footer__nav-link">Contact</a>
+          </nav>
+        </div>
+        <div>
+          <p class="footer__heading">Contact</p>
+          <div class="footer__contact-item">
+            <span class="footer__contact-label">Address</span>
+            <address class="footer__contact-value">617 Stamps Landing<br>Vancouver, BC V5Z 3Z1</address>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-label">Phone</span>
+            <a href="tel:+16047079454" class="footer__contact-value">(604) 707-9454</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span class="js-year"></span> Riviera Cafe & Restaurant. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="contact.html" class="footer__bottom-link">Reservations</a>
+          <a href="about.html"   class="footer__bottom-link">About</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>
